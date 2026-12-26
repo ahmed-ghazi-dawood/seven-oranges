@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Seven Oranges</title>
+    <meta property="og:site_name" content="Seven Oranges" />
+    <meta property="og:title" content="Seven Oranges" />
+    <meta property="og:description" content="Seven oranges, one bottle, nothing else." />
+    <meta property="og:image" content="https://ahmed-ghazi-dawood.github.io/seven-oranges/media/share.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="description"
+      content="Seven oranges, one bottle, nothing else. An invented juice brand with a website that opens like a bottle."
+    />
+    <meta name="theme-color" content="#f09a2c" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="preload" href="fonts/Bricolage.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css?v=3" />
+  </head>
+  <body class="closed">
+    <header>
+      <a id="logo" class="logo" href="./" aria-label="Seven Oranges"
+        ><svg viewBox="-52 -52 104 104" aria-hidden="true">
+          <circle r="15" />
+          <circle cx="30.600" cy="17.700" r="15" />
+          <circle cy="35.400" r="15" />
+          <circle cx="-30.600" cy="17.700" r="15" />
+          <circle cx="-30.600" cy="-17.700" r="15" />
+          <circle cy="-35.400" r="15" />
+          <circle cx="30.600" cy="-17.700" r="15" /></svg
+        ><span>Seven<br />Oranges</span></a
+      >
+      <nav><a href="#inside">What goes in</a><a href="#boxes">Boxes</a><a href="#days">Three days</a></nav>
+    </header>
+
+    <main>
+      <section id="top">
+        <img
+          id="bottle"
+          src="media/bottle.jpg"
+          alt="A cold glass bottle of orange juice between fresh oranges"
+          fetchpriority="high"
+        />
+        <div class="say">
+          <h1>Seven oranges.<br />One bottle.</h1>
+          <p>That is the whole recipe.</p>
+          <div class="do">
+            <a class="button" href="#boxes">Pick a box</a
+            ><button id="again" class="quiet" type="button">Open it again</button>
+          </div>
+        </div>
+        <svg id="juice" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+          <path class="back" />
+          <path class="front" />
+          <path class="skin" />
+        </svg>
+        <video
+          id="pour"
+          src="media/open.mp4"
+          poster="media/open.jpg"
+          muted
+          autoplay
+          playsinline
+          preload="auto"
+          aria-label="The bottle opens and the juice jumps out"
+        ></video>
+      </section>
+
+      <section id="inside">
+        <h2>What goes in</h2>
+        <figure>
+          <video
+            id="roll"
+            src="media/oranges.mp4"
+            poster="media/oranges.jpg"
+            muted
+            playsinline
+            preload="auto"
+            aria-label="Seven oranges roll into a line"
+          ></video>
+          <figcaption>
+            <span>Orange</span><span>Orange</span><span>Orange</span><span>Orange</span><span>Orange</span
+            ><span>Orange</span><span>Orange</span>
+          </figcaption>
+        </figure>
+        <p class="out">What stays out: <s>water</s> <s>sugar</s> <s>concentrate</s></p>
+      </section>
+
+      <section id="boxes">
+        <h2>Pick a box</h2>
+        <div class="cards">
+          <article>
+            <img src="media/box6.jpg" alt="An open box with six bottles" loading="lazy" />
+            <div>
+              <h3>6 bottles</h3>
+              <b>$24</b><button type="button" data-add="6" aria-label="Add a box of 6">Add</button>
+            </div>
+          </article>
+          <article>
+            <img src="media/box12.jpg" alt="An open box with twelve bottles" loading="lazy" />
+            <div>
+              <h3>12 bottles</h3>
+              <b>$44</b><button type="button" data-add="12" aria-label="Add a box of 12">Add</button>
+            </div>
+          </article>
+          <article>
+            <img src="media/box24.jpg" alt="An open box with twenty-four bottles" loading="lazy" />
+            <div>
+              <h3>24 bottles</h3>
+              <b>$80</b><button type="button" data-add="24" aria-label="Add a box of 24">Add</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="days">
+        <img
+          src="media/days.jpg"
+          alt="Three bottles: a full one, a half full one and one that is almost empty"
+          loading="lazy"
+        />
+        <h2>Drink it in three days</h2>
+        <p>There is nothing in it that would keep it longer.</p>
+        <ol>
+          <li>Day one</li>
+          <li>Day two</li>
+          <li>Day three</li>
+        </ol>
+      </section>
+    </main>
+
+    <footer>
+      <p class="big" aria-hidden="true">Seven Oranges</p>
+      <p>
+        Seven Oranges is an invented brand. You can’t buy the juice, only look at it: the bottle, the splash
+        and the boxes are 3D, made in Blender. The website and its film show what
+        <a href="https://github.com/ahmed-ghazi-dawood/sitefilm">Sitefilm</a> does.
+      </p>
+    </footer>
+
+    <button id="basket" type="button" hidden aria-live="polite">
+      <i><b></b></i><span></span>
+    </button>
+    <script src="app.js?v=3"></script>
+  </body>
+</html>
