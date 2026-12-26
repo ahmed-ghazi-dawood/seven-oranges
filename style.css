@@ -375,13 +375,22 @@ h3 {
 }
 
 footer {
+  container-type: inline-size;
   background: var(--sky);
   padding: 92px var(--side) 70px;
 }
+/* the name fills the page exactly from margin to margin, at every size */
 footer .big {
-  font-size: clamp(54px, 18.7vw, 380px);
+  font-size: 16.4vw;
+  font-size: calc(100cqw / 5.225);
   white-space: nowrap;
-  margin-left: -0.05em;
+  margin-left: -0.019em;
+}
+@media (max-width: 700px) {
+  footer .big {
+    font-size: 15vw;
+    font-size: calc(100cqw / 5.6);
+  }
 }
 footer p:last-child {
   max-width: 34em;
@@ -452,15 +461,16 @@ footer p:last-child {
   #days {
     height: auto;
     min-height: 0;
-    padding: 64px var(--side) 88vw;
+    padding: 64px var(--side) 80vw;
   }
   #days ol {
-    inset: auto -30vw 14px;
-    grid-template-columns: repeat(3, 39.5vw);
+    inset: auto -30vw 1.4vw;
+    grid-template-columns: repeat(3, 35.9vw);
+    font-size: clamp(12px, 3.9vw, 24px);
   }
   #days img {
-    inset: auto auto 0 -28vw;
-    width: 156vw;
+    inset: auto auto 0 -21vw;
+    width: 142vw;
     height: auto;
     max-width: none;
     mask-image: linear-gradient(transparent, #000 26%);
